@@ -1,1 +1,1 @@
-![Joann Michel Razafinimanana](./profile-banner.png)
+![Joann Michel Razafinimanana — monogramme JM](./profile-banner-portfolio.png)
